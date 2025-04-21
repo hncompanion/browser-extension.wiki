@@ -1,1 +1,1 @@
-Welcome to the browser-extension wiki!
+Welcome to the hn-enhancer wiki!
